@@ -42,7 +42,7 @@ export default function Projects() {
 
             </div>
 
-            <div className="p-10 flex flex-col justify-center">
+            <div className="p-10 flex flex-col justify-center items-center">
 
               <h3 className="text-4xl font-bold">
                 {project.title}
