@@ -14,7 +14,7 @@ export default function Contact() {
         initial={{ opacity:0, scale:.9 }}
         whileInView={{ opacity:1, scale:1 }}
         viewport={{ once:true }}
-        className="glass rounded-[40px] p-14 text-center"
+        className="glass rounded-[40px] p-14 text-center grid items-center justify-center"
       >
 
         <h2 className="text-5xl font-bold">
@@ -28,7 +28,7 @@ export default function Contact() {
 
         <a
           href="mailto:novacore@gmail.com"
-          className="inline-flex mt-10 items-center gap-3 bg-cyan-500 hover:bg-cyan-400 px-8 py-4 rounded-xl"
+          className="inline-flex mt-10 items-center gap-3 bg-cyan-500 hover:bg-cyan-400 px-8 py-4 rounded-xl mx-auto"
         >
           <Mail />
 
