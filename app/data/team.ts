@@ -5,7 +5,7 @@ export const team = [
     image: "https://randomuser.me/api/portraits/men/32.jpg",
     description:
       "Specializes in Laravel, Next.js and scalable backend systems.",
-    skills: ["Laravel", "Next.js", "MySQL","NodeJS"],
+    skills: ["Laravel", " Svelte.js", "MySQL","NodeJS"],
   },
   {
     name: "Eugene Carlos",

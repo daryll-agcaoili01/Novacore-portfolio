@@ -6,8 +6,8 @@ export const projects = [
       "A modern multi-vendor e-commerce platform built with Next.js and Laravel.",
     image: "/projects/portfolio_p1.png",
     technologies: [
-      "Next.js",
-      "Laravel",
+      "React js",
+      "Nodejs",
       "MySQL",
       "Tailwind",
     ],
@@ -35,7 +35,7 @@ export const projects = [
       "Patient records, appointments, and analytics dashboard.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80",
     technologies: [
-      "Next.js",
+      "Angular js",
       "Prisma",
       "PostgreSQL",
     ],

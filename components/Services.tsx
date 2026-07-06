@@ -14,7 +14,7 @@ const services = [
   {
     icon: Code2,
     title: "Web Development",
-    desc: "Modern web applications using React and Next.js.",
+    desc: "Modern web applications using React, Nodejs etc.",
   },
   {
     icon: Smartphone,
@@ -24,7 +24,7 @@ const services = [
   {
     icon: Database,
     title: "Backend APIs",
-    desc: "Secure REST APIs with Laravel.",
+    desc: "Secure REST APIs with Nodejs.",
   },
   {
     icon: Globe,
