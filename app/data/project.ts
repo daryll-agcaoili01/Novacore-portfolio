@@ -4,7 +4,7 @@ export const projects = [
     title: "NovaCommerce",
     description:
       "A modern multi-vendor e-commerce platform built with Next.js and Laravel.",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+    image: "/projects/portfolio_p1.png",
     technologies: [
       "Next.js",
       "Laravel",
