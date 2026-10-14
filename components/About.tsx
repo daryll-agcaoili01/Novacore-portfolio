@@ -3,9 +3,9 @@
 import { motion } from "framer-motion";
 
 const stats = [
-  { value: "20+", label: "Projects" },
-  { value: "8", label: "Developers" },
-  { value: "4+", label: "Years Experience" },
+  { value: "8+", label: "Projects" },
+  { value: "4", label: "Developers" },
+  { value: "3+", label: "Years Experience" },
   { value: "100%", label: "Commitment" },
 ];
 
